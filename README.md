@@ -13,20 +13,20 @@ To run the tests of an arbitrary exercise, do the following:
 
 Once the test runner has finished, its results will be written to `<output-dir>/results.json`.
 
-Besides Pyret, the runner needs `bash` and `python3`.
+Besides Pyret and NodeJS, the runner needs `bash`.
 
 ## Results
 
 The results follow [version 3 of the test runner interface][interface].
 Each `check` block in `<exercise-slug>-test.arr` is reported as one test; an unnamed block is called `check-block-N`.
-`bin/run.sh` starts `bin/run.py`, which asks Pyret for its check results as JSON and turns them into `results.json`.
+`bin/run.sh` starts `bin/run.js`, which asks Pyret for its check results as JSON and turns them into `results.json`.
 
 A comment line `## task N` inside a check block links the test to task `N` of a concept exercise (`task_id`).
 The line is left out of the test's `test_code`.
 Blank lines at the start and end of `test_code` are dropped.
 
 What a check block prints while it runs is the test's `output`, cut off at 500 characters.
-`bin/run.py` tells them apart by making each block print a marker first, on the block's header line.
+`bin/run.js` tells them apart by making each block print a marker first, on the block's header line.
 What is printed while the solution and test file load goes with the first test.
 If the run ends in error, what was printed comes before the error in `message`.
 

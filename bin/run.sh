@@ -22,4 +22,4 @@ if [[ -z "$1" || -z "$2" || -z "$3" ]]; then
     exit 1
 fi
 
-exec python3 "$(dirname "$(realpath "$0")")/run.py" "$@"
+exec node "$(dirname "$(realpath "$0")")/run.js" "$@"
