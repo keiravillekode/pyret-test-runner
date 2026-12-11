@@ -1,6 +1,6 @@
 use context starter2024
 
-include file("fail-if-a-block-has-passing-and-failing-checks.arr")
+include file("fail-if-a-test-has-passing-and-failing-assertions.arr")
 
 check "double doubles":
   double(2) is 4

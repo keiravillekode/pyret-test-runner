@@ -1,6 +1,6 @@
 use context starter2024
 
-include file("pass-if-solution-prints-too-much.arr")
+include file("misc-output-truncated.arr")
 
 check "prints too much":
   shout(600) is "done"

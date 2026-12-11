@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "status": "fail",
+  "tests": [
+    {
+      "name": "returns-true returns true",
+      "status": "pass",
+      "test_code": "returns-true() is true"
+    },
+    {
+      "name": "returns-false returns true",
+      "status": "fail",
+      "message": "line 19, column 4: failed because:\n\nValues not equal false true",
+      "test_code": "returns-false() is true"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 use context starter2024
 
-include file("pass-if-solution-prints.arr")
+include file("misc-output-captured.arr")
 
 check "greets by name":
   greet("Alice") is "Hello, Alice!"

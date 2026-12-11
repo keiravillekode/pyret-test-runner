@@ -1,6 +1,6 @@
 use context starter2024
 
-include file("pass-if-all-tasks-pass.arr")
+include file("concept-task-ids.arr")
 
 check "expected minutes in oven":
   ## task 1
@@ -22,7 +22,6 @@ check "preparation time in minutes for one layer":
   preparation-time-in-minutes(1) is 2
 end
 
-check "preparation time in minutes for multiple layers":
-  ## task 3
-  preparation-time-in-minutes(4) is 8
+check "total time for two layers, not linked to a task":
+  preparation-time-in-minutes(2) + remaining-minutes-in-oven(30) is 14
 end

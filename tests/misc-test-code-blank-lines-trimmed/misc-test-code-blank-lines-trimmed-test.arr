@@ -1,6 +1,6 @@
 use context starter2024
 
-include file("pass-if-test-code-has-blank-lines.arr")
+include file("misc-test-code-blank-lines-trimmed.arr")
 
 check "blank lines around and inside the block":
 
